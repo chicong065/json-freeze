@@ -1,0 +1,11 @@
+Test vectors in `input/` and `output/` are vendored from:
+
+  https://github.com/cyberphone/json-canonicalization/tree/master/testdata
+
+The upstream repository is licensed under the Apache License, Version 2.0.
+A copy of that license is included in this directory as `UPSTREAM-LICENSE`.
+
+Only the test data JSON files, along with the testdata README and the full
+upstream LICENSE, have been vendored. No source code, test harness, or
+reference implementation from the upstream repository is included in this
+project and no upstream source is depended upon at runtime.
